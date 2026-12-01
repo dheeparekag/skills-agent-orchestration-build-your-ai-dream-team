@@ -1,0 +1,77 @@
+{
+  "updated": "2026-12-01",
+  "projects": [
+    {
+      "id": "docs-revamp",
+      "name": "Docs Revamp",
+      "owner": "Mona Lisa",
+      "status": "on-track",
+      "priority": "medium",
+      "summary": "Rewriting the project documentation so new contributors can get set up and make their first change quickly.",
+      "recentActivity": {
+        "date": "2026-11-29",
+        "description": "Merged new getting-started guide"
+      }
+    },
+    {
+      "id": "api-gateway-v2",
+      "name": "API Gateway v2",
+      "owner": "Alex Kim",
+      "status": "at-risk",
+      "priority": "high",
+      "summary": "Building the next-generation API gateway with better routing, rate limiting, and observability for all services.",
+      "recentActivity": {
+        "date": "2026-11-30",
+        "description": "Load test showed latency regression"
+      }
+    },
+    {
+      "id": "mobile-onboarding",
+      "name": "Mobile Onboarding",
+      "owner": "Priya Patel",
+      "status": "blocked",
+      "priority": "high",
+      "summary": "Redesigning the mobile sign-up flow to help new users get started with fewer steps and clearer consent choices.",
+      "recentActivity": {
+        "date": "2026-11-25",
+        "description": "Waiting on design sign-off for consent screen"
+      }
+    },
+    {
+      "id": "ci-pipeline-speedup",
+      "name": "CI Pipeline Speedup",
+      "owner": "Jordan Lee",
+      "status": "completed",
+      "priority": "low",
+      "summary": "Optimized the continuous integration pipeline so contributors get faster feedback on their pull requests.",
+      "recentActivity": {
+        "date": "2026-11-20",
+        "description": "Cut build time from 14 to 6 minutes"
+      }
+    },
+    {
+      "id": "accessibility-audit",
+      "name": "Accessibility Audit",
+      "owner": "Sam Rivera",
+      "status": "on-track",
+      "priority": "high",
+      "summary": "Reviewing and fixing accessibility issues across the product so everyone can use it comfortably.",
+      "recentActivity": {
+        "date": "2026-11-28",
+        "description": "Fixed 12 contrast issues in settings"
+      }
+    },
+    {
+      "id": "search-indexer",
+      "name": "Search Indexer",
+      "owner": "Taylor Chen",
+      "status": "on-hold",
+      "priority": "low",
+      "summary": "Rebuilding the search indexing service to return fresher and more relevant results.",
+      "recentActivity": {
+        "date": "2026-11-10",
+        "description": "Paused pending Q1 roadmap review"
+      }
+    }
+  ]
+}
